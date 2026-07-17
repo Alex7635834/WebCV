@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexandre Ruiz | Élève-Ingénieur Mines de Douai</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="#home" class="logo">Alexandre Ruiz<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#experiences">Expériences</a></li>
+                <li><a href="#assoc">Associatif</a></li> 
+                <li><a href="#formations">Formations</a></li>
+                <li><a href="#competences">Compétences</a></li> 
+                <li><a href="#certifications">Certifications</a></li> 
+                <li><a href="#contact" class="btn-nav">Me Contacter</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <span class="badge">Recherche PFE - Mars 2027</span>
+                <h1>Élève-Ingénieur de l'École des Mines de Douai</h1>
+                <p>Spécialisation Systèmes Intelligents, Sécurisés et Communicants. Déterminé, sérieux et autonome, je serai un élément moteur au sein de votre structure !</p>
+                <div class="cta-group">
+                    <a href="#contact" class="btn-primary">Me recruter</a>
+                    <a href="https://github.com/Alex7635834/" target="_blank" class="btn-secondary">
+                        <i class="fab fa-github"></i> Mon GitHub
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="profile.jpg" alt="Alexandre Ruiz">
+            </div>
+        </div>
+    </section>
+
+    <section id="experiences" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Expériences Professionnelles</h2>
+            
+            <div class="card-row">
+                <div class="card-image">
+                    <img src="worldline.jpeg" alt="Logo Worldline" class="clickable-img">
+                </div>
+                <div class="card-content">
+                    <div class="date">Avril - Juillet 2026</div>
+                    <h3>Assistant ingénieur DevOps SRE chez Worldline</h3>
+                    <p>Analyse de flux de données clients via AWS sur des datasets de 100+ Go et monitoring CloudWatch lors de pics de charge (+10 000 utilisateurs simultanés pour Ticketmaster).</p>
+                    <ul class="task-list">
+                        <li>
+                            <i class="fas fa-check"></i> 
+                            <strong>Automatisation & Déploiement</strong> Création et maintenance de solutions (scripts Python, requêtes Cron, fonctions Lambda) pour les pipelines de collecte et d'alerting. Déploiement d'infrastructures avec Terraform.
+                        </li>
+                        <li>
+                            <i class="fas fa-check"></i> 
+                            <strong>Sécurité</strong> Participation à la gestion de 5 incidents de sécurité (détection, analyse et remédiation en production).
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card-row reverse">
+                <div class="card-image">
+                    <img src="optima.png" alt="Logo Optima AI">
+                </div>
+                <div class="card-content">
+                    <div class="date">Février - Mai 2026</div>
+                    <h3>Développeur IA chez Optima AI</h3>
+                    <p>Développement d'un outil d'analyse et de création de rapport pour notice industrielle. Projet mené en autonomie via la Junior Entreprise de l'école des Mines de Douai.</p>
+                    <ul class="task-list">
+                        <li><i class="fas fa-check"></i> <strong>Architecture Microservices</strong> Conception d'une application d'audit documentaire automatisé (Docker, FastAPI, Celery) traitant 100 pages en 7 min, avec 5 microservices communiquant via REST API.</li>
+                        <li><i class="fas fa-check"></i> <strong>IA & Vision</strong> Extraction de données, vision par ordinateur (OpenCV), NLP et LLM local pour l'analyse de conformité.</li>
+                        <li><i class="fas fa-check"></i> <strong>Reporting</strong> Calcul de score algorithmique et génération automatisée de rapports PDF.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card-row">
+                <div class="card-image">
+                    <a href="https://www.misyl.net" target="_blank">
+                        <img src="misyl2.jpg" alt="Bureaux Misyl Services" class="clickable-img">
+                    </a>
+                </div>
+                <div class="card-content">
+                    <div class="date">Mai - Août 2025</div>
+                    <h3>Stagiaire chez Misyl Services</h3>
+                    <p>Développement mobile et automatisation intelligente (Réf: Michael Delvoye).</p>
+                    <ul class="task-list">
+                        <li>
+                            <i class="fas fa-check"></i> 
+                            <strong>Développement & IA</strong> Création d'applications mobiles (Flutter/Supabase) avec pipelines IA (OCR Mistral/LLM) et déploiement d'infrastructures locales (Docker/Ollama).
+                        </li>
+                        <li>
+                            <i class="fas fa-check"></i> 
+                            <strong>Automatisation</strong> Conception d'agents intelligents via n8n et exploitation de l'API Microsoft Graph pour l'audit. Livraison de 2 apps et 3 pipelines IA en pré-production.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="formations" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Parcours Académique</h2>
+
+            <div class="grid-3">
+                <article class="school-card">
+                    <div class="school-img" style="background-image: url('polytechnique.jpeg');"></div>
+                    <div class="school-info">
+                        <h4>École Polytechnique de Montréal</h4>
+                        <span class="school-year">Août - Décembre 2026</span>
+                        <p><strong>Échange universitaire</strong></p>
+                        <p>Cybersécurité de l'IA : attaques adversariales (FGSM, PGD, C&W), empoisonnement de modèles ML, défenses. Applications sur infrastructures critiques.</p>
+                        <p style="margin-top: 10px;">Architecture bas-niveau : microprocesseurs, pipeline CPU, assembleur, systèmes embarqués.</p>
+                    </div>
+                </article>
+
+                <article class="school-card">
+                    <div class="school-img" style="background-image: url('imt.jpg');"></div>
+                    <div class="school-info">
+                        <h4>IMT Nord Europe (Mines de Douai)</h4>
+                        <span class="school-year">2024 - 2027 • GPA: 3,7/4</span>
+                        <p><strong>Diplôme d'ingénieur</strong></p>
+                        <p>Spécialisation <strong>Systèmes Intelligents, Sécurisés et Communicants</strong> : Architectures réseaux (4G/5G, IPv6), sécurisation (cybersécurité, ethical hacking, analyse de risque, RGPD).</p>
+                        <p style="margin-top: 10px;">Conception de solutions Cloud et Microservices. Data, Machine Learning et projets de recherche électronique embarqué.</p>
+                    </div>
+                </article>
+
+                <article class="school-card">
+                    <div class="school-img" style="background-image: url('massena.jpg');"></div>
+                    <div class="school-info">
+                        <h4>Lycée Masséna (Nice)</h4>
+                        <span class="school-year">2022 - 2024</span>
+                        <p><strong>CPGE Scientifique (PCSI/PC)</strong></p>
+                        <p>Classe préparatoire aux grandes écoles. Rigueur, organisation et capacité de travail intense.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="assoc" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title">Engagements Associatifs</h2>
+            
+            <div class="card-row">
+                <div class="card-image">
+                    <img src="europe.jpg" alt="Projet Europe">
+                </div>
+                <div class="card-content">
+                    <div class="date">Sept 2024 - Mai 2025</div>
+                    <h3>Responsable Communication - Projet "Mission Eurydice"</h3>
+                    <p>Création d'un Escape Game de plateau en collaboration avec la Maison de l'Europe de Douai.</p>
+                    <ul class="task-list">
+                        <li><i class="fas fa-check"></i> Collaboration avec 5 camarades et la maison de l'Europe de Douai.</li>
+                        <li><i class="fas fa-check"></i> Gestion de l'inauguration du jeu devant deux classes de collège.</li>
+                        <li><i class="fas fa-check"></i> Développement de la stratégie de communication (interviews, vidéo, invitations...).</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="grid-3" style="margin-top: 3rem;">
+                <article class="school-card">
+                    <div class="school-img" style="background-image: url('cuisine.jpg'); height: 150px;"></div>
+                    <div class="school-info">
+                        <h4>Club Cuisine "Cuis'Mines"</h4>
+                        <span class="school-year">Respo Com'</span>
+                        <p>Gestion de la communication du club, organisation d'ateliers culinaires et promotion des événements gastronomiques.</p>
+                    </div>
+                </article>
+
+                <article class="school-card">
+                    <div class="school-img" style="background-image: url('cinema.jpg'); height: 150px;"></div>
+                    <div class="school-info">
+                        <h4>Club Ciné "Club Popcorn"</h4>
+                        <span class="school-year">Respo Critique</span>
+                        <p>Animation des séances, sélection des œuvres et rédaction de critiques cinématographiques.</p>
+                    </div>
+                </article>
+
+                <article class="school-card">
+                    <div class="school-img" style="background-image: url('telethon2.jpg'); height: 150px;"></div>
+                    <div class="school-info">
+                        <h4>Téléthon IMT</h4>
+                        <span class="school-year">Respo Sponsor</span>
+                        <p>Démarchage d'entreprises, négociation de partenariats et logistique pour la levée de fonds.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    
+    <section id="hobbies" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title">Passions & Hobbies</h2>
+            <div class="skills-grid">
+                
+                <div class="skill-category">
+                    <i class="fas fa-running icon-category"></i>
+                    <h4>Sports</h4>
+                    <div class="tags">
+                        <span><i class="fas fa-bicycle"></i> Vélo</span>
+                        <span><i class="fas fa-basketball-ball"></i> Basket-Ball</span>
+                        <span><i class="fas fa-swimmer"></i> Natation</span>
+                        <span><i class="fas fa-fist-raised"></i> Boxe</span>
+                        <span><i class="fas fa-life-ring"></i> Sauvetage Sportif</span>
+                    </div>
+                    </div>
+
+                <div class="skill-category">
+                    <i class="fas fa-plane-departure icon-category"></i>
+                    <h4>Voyages</h4>
+                    <p style="font-size: 0.9rem; color: #666; margin-bottom: 10px;">Ouverture culturelle et adaptabilité.</p>
+                    <div class="tags">
+                        <span>Sardaigne</span>
+                        <span>Maroc</span>
+                        <span>Angleterre</span>
+                        <span>Indonésie</span>
+                        <span>Pologne</span>
+                        <span>Espagne</span>
+                    </div>
+                    </div>
+
+                <div class="skill-category">
+                    <i class="fas fa-book-open icon-category"></i>
+                    <h4>Culture & Autres</h4>
+                    <div class="tags">
+                        <span>Cinéma</span>
+                        <span>Lecture</span>
+                        <span>Musique (Piano)</span>
+                        <span>Bénévolat</span>
+                        <span>Associatif</span>
+                    </div>
+                    </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="competences" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Compétences Techniques</h2>
+            
+            <div class="grid-3">
+                <div class="skill-category">
+                    <i class="fas fa-shield-alt icon-category"></i>
+                    <h4>Sécurité</h4>
+                    <div class="tags">
+                        <span>nmap</span>
+                        <span>Burp Suite</span>
+                        <span>SQLMap</span>
+                        <span>Hydra</span>
+                        <span>Wireshark</span>
+                        <span>OWASP ZAP</span>
+                        <span>Metasploit</span>
+                        <span>Hashcat</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <i class="fas fa-cloud icon-category"></i>
+                    <h4>Cloud & DevOps</h4>
+                    <div class="tags">
+                        <span>AWS (CloudWatch, Athena, Lambda)</span>
+                        <span>Terraform</span>
+                        <span>Docker</span>
+                        <span>Grafana</span>
+                        <span>Git</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <i class="fas fa-code icon-category"></i>
+                    <h4>Développement</h4>
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>Java</span>
+                        <span>C++</span>
+                        <span>SQL/MySQL</span>
+                        <span>Flutter</span>
+                        <span>Linux</span>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top: 2rem; display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap;">
+                <div class="skill-category" style="width: 100%; max-width: 450px; text-align: center;">
+                    <i class="fas fa-brain icon-category"></i>
+                    <h4>IA & Data</h4>
+                    <div class="tags" style="justify-content: center;">
+                        <span>FastAPI</span>
+                        <span>Celery</span>
+                        <span>NLP</span>
+                        <span>LLM (local)</span>
+                        <span>OpenCV</span>
+                        <span>n8n</span>
+                        <span>Supabase</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" style="width: 100%; max-width: 450px; text-align: center;">
+                    <i class="fas fa-language icon-category"></i>
+                    <h4>Langues</h4>
+                    <div class="tags" style="justify-content: center;">
+                        <span>Anglais : Courant (C1)</span>
+                        <span>Espagnol : Intermédiaire (B1)</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="certifications" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title">Badges & Certifications</h2>
+            
+            <div class="grid-3">
+                <article class="school-card" style="padding: 2rem; align-items: center; text-align: center;">
+                    <i class="fas fa-network-wired icon-category" style="margin-bottom: 1rem;"></i>
+                    <div class="school-info" style="padding: 0;">
+                        <h4>Réseau & Cybersécurité</h4>
+                        <p style="margin-top: 1rem;"><strong>Certificate Stormshield Network Administrator</strong></p>
+                        <p><strong>Introduction to Cybersecurity</strong> (Cisco Academy)</p>
+                    </div>
+                </article>
+
+                <article class="school-card" style="padding: 2rem; align-items: center; text-align: center;">
+                    <i class="fas fa-laptop-code icon-category" style="margin-bottom: 1rem;"></i>
+                    <div class="school-info" style="padding: 0;">
+                        <h4>Pratique CTF</h4>
+                        <span class="school-year">TryHackMe & RootMe</span>
+                        <p style="margin-top: 1rem;">Challenges résolus en pentest web (SQLI, XSS), système (PATH hijacking, SUID, privesc) et réseau.</p>
+                    </div>
+                </article>
+
+                <article class="school-card" style="padding: 2rem; align-items: center; text-align: center;">
+                    <i class="fas fa-medkit icon-category" style="margin-bottom: 1rem;"></i>
+                    <div class="school-info" style="padding: 0;">
+                        <h4>Autres Compétences</h4>
+                        <p style="margin-top: 1rem;"><strong>Gestion de Projet</strong> (MOOC, Parcours Avancé)</p>
+                        <p style="margin-top: 0.5rem;"><strong>Secourisme :</strong></p>
+                        <div class="tags" style="justify-content: center; margin-top: 0.5rem;">
+                            <span>BNSSA</span>
+                            <span>PSE 1</span>
+                            <span>PSE 2</span>
+                            <span>SBAN</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-padding contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2>Restons en contact</h2>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <strong>Adresse</strong>
+                            <p>59650 Villeneuve d'Ascq</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <strong>Email</strong>
+                            <p><a href="mailto:alexandreruiznice@gmail.com">alexandreruiznice@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <strong>Téléphone</strong>
+                            <p>06 63 77 00 76</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fab fa-github"></i>
+                        <div>
+                            <strong>GitHub</strong>
+                            <p><a href="https://github.com/Alex7635834/" target="_blank">Alex7635834</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2530.99!2d3.13!3d50.62!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c2d6!2sVilleneuve-d'Ascq!5e0!3m2!1sfr!2sfr!4v1600000000000" 
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Alexandre Ruiz. CV Ingénieur.</p>
+    </footer>
+
+</body>
+</html>
