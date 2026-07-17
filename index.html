@@ -15,8 +15,8 @@
             <a href="#home" class="logo">Alexandre Ruiz<span>.</span></a>
             <ul class="nav-links">
                 <li><a href="#experiences">Expériences</a></li>
-                <li><a href="#assoc">Associatif</a></li> 
                 <li><a href="#formations">Formations</a></li>
+                <li><a href="#projets">Projets</a></li>
                 <li><a href="#competences">Compétences</a></li> 
                 <li><a href="#certifications">Certifications</a></li> 
                 <li><a href="#contact" class="btn-nav">Me Contacter</a></li>
@@ -31,7 +31,9 @@
                 <h1>Élève-Ingénieur de l'École des Mines de Douai</h1>
                 <p>Spécialisation Systèmes Intelligents, Sécurisés et Communicants. Déterminé, sérieux et autonome, je serai un élément moteur au sein de votre structure !</p>
                 <div class="cta-group">
-                    <a href="#contact" class="btn-primary">Me recruter</a>
+                    <a href="cv_v4.pdf" class="btn-primary" download>
+                        <i class="fas fa-file-download"></i> Télécharger mon CV
+                    </a>
                     <a href="https://github.com/Alex7635834/" target="_blank" class="btn-secondary">
                         <i class="fab fa-github"></i> Mon GitHub
                     </a>
@@ -54,15 +56,15 @@
                 <div class="card-content">
                     <div class="date">Avril - Juillet 2026</div>
                     <h3>Assistant ingénieur DevOps SRE chez Worldline</h3>
-                    <p>Analyse de flux de données clients via AWS sur des datasets de 100+ Go et monitoring CloudWatch lors de pics de charge (+10 000 utilisateurs simultanés pour Ticketmaster).</p>
+                    <p>Analyse de flux de données clients via AWS Athena sur des datasets de 100+ Go et monitoring CloudWatch lors de pics de charge (+10 000 utilisateurs simultanés pour Ticketmaster).</p>
                     <ul class="task-list">
                         <li>
                             <i class="fas fa-check"></i> 
-                            <strong>Automatisation & Déploiement</strong> Création et maintenance de solutions (scripts Python, requêtes Cron, fonctions Lambda) pour les pipelines de collecte et d'alerting. Déploiement d'infrastructures avec Terraform.
+                            <strong>Automatisation & Déploiement :</strong> Création et maintenance de solutions (scripts Python, requêtes Cron, fonctions Lambda) pour les pipelines de collecte et d'alerting. Déploiement d'infrastructures avec Terraform.
                         </li>
                         <li>
                             <i class="fas fa-check"></i> 
-                            <strong>Sécurité</strong> Participation à la gestion de 5 incidents de sécurité (détection, analyse et remédiation en production).
+                            <strong>Sécurité :</strong> Participation à la gestion de 5 incidents de sécurité (détection, analyse et remédiation en production).
                         </li>
                     </ul>
                 </div>
@@ -75,11 +77,11 @@
                 <div class="card-content">
                     <div class="date">Février - Mai 2026</div>
                     <h3>Développeur IA chez Optima AI</h3>
-                    <p>Développement d'un outil d'analyse et de création de rapport pour notice industrielle. Projet mené en autonomie via la Junior Entreprise de l'école des Mines de Douai.</p>
+                    <p>Projet mené en autonomie via la Junior Entreprise de l'école des Mines de Douai.</p>
                     <ul class="task-list">
-                        <li><i class="fas fa-check"></i> <strong>Architecture Microservices</strong> Conception d'une application d'audit documentaire automatisé (Docker, FastAPI, Celery) traitant 100 pages en 7 min, avec 5 microservices communiquant via REST API.</li>
-                        <li><i class="fas fa-check"></i> <strong>IA & Vision</strong> Extraction de données, vision par ordinateur (OpenCV), NLP et LLM local pour l'analyse de conformité.</li>
-                        <li><i class="fas fa-check"></i> <strong>Reporting</strong> Calcul de score algorithmique et génération automatisée de rapports PDF.</li>
+                        <li><i class="fas fa-check"></i> <strong>Architecture Microservices :</strong> Conception d'une application d'audit documentaire automatisé (Docker, FastAPI, Celery) traitant 100 pages en 7 min.</li>
+                        <li><i class="fas fa-check"></i> <strong>IA & Vision :</strong> Extraction de données, vision par ordinateur (OpenCV), NLP et LLM local pour l'analyse de conformité.</li>
+                        <li><i class="fas fa-check"></i> <strong>Reporting :</strong> Calcul de score algorithmique et génération automatisée de rapports PDF.</li>
                     </ul>
                 </div>
             </div>
@@ -97,59 +99,17 @@
                     <ul class="task-list">
                         <li>
                             <i class="fas fa-check"></i> 
-                            <strong>Développement & IA</strong> Création d'applications mobiles (Flutter/Supabase) avec pipelines IA (OCR Mistral/LLM) et déploiement d'infrastructures locales (Docker/Ollama).
+                            <strong>Développement & IA :</strong> Création d'applications mobiles (Flutter/Supabase) avec pipelines IA (OCR Mistral/LLM) et déploiement d'infrastructures locales (Docker/Ollama).
                         </li>
                         <li>
                             <i class="fas fa-check"></i> 
-                            <strong>Automatisation</strong> Conception d'agents intelligents via n8n et exploitation de l'API Microsoft Graph pour l'audit. Livraison de 2 apps et 3 pipelines IA en pré-production.
+                            <strong>Automatisation :</strong> Conception d'agents intelligents via n8n et exploitation de l'API Microsoft Graph pour l'audit. Livraison de 2 apps et 3 pipelines IA en pré-production.
                         </li>
                     </ul>
                 </div>
             </div>
         </div>
     </section>
-
-
-    <section id="formations" class="section-padding">
-        <div class="container">
-            <h2 class="section-title">Parcours Académique</h2>
-
-            <div class="grid-3">
-                <article class="school-card">
-                    <div class="school-img" style="background-image: url('polytechnique.jpeg');"></div>
-                    <div class="school-info">
-                        <h4>École Polytechnique de Montréal</h4>
-                        <span class="school-year">Août - Décembre 2026</span>
-                        <p><strong>Échange universitaire</strong></p>
-                        <p>Cybersécurité de l'IA : attaques adversariales (FGSM, PGD, C&W), empoisonnement de modèles ML, défenses. Applications sur infrastructures critiques.</p>
-                        <p style="margin-top: 10px;">Architecture bas-niveau : microprocesseurs, pipeline CPU, assembleur, systèmes embarqués.</p>
-                    </div>
-                </article>
-
-                <article class="school-card">
-                    <div class="school-img" style="background-image: url('imt.jpg');"></div>
-                    <div class="school-info">
-                        <h4>IMT Nord Europe (Mines de Douai)</h4>
-                        <span class="school-year">2024 - 2027 • GPA: 3,7/4</span>
-                        <p><strong>Diplôme d'ingénieur</strong></p>
-                        <p>Spécialisation <strong>Systèmes Intelligents, Sécurisés et Communicants</strong> : Architectures réseaux (4G/5G, IPv6), sécurisation (cybersécurité, ethical hacking, analyse de risque, RGPD).</p>
-                        <p style="margin-top: 10px;">Conception de solutions Cloud et Microservices. Data, Machine Learning et projets de recherche électronique embarqué.</p>
-                    </div>
-                </article>
-
-                <article class="school-card">
-                    <div class="school-img" style="background-image: url('massena.jpg');"></div>
-                    <div class="school-info">
-                        <h4>Lycée Masséna (Nice)</h4>
-                        <span class="school-year">2022 - 2024</span>
-                        <p><strong>CPGE Scientifique (PCSI/PC)</strong></p>
-                        <p>Classe préparatoire aux grandes écoles. Rigueur, organisation et capacité de travail intense.</p>
-                    </div>
-                </article>
-            </div>
-        </div>
-    </section>
-
 
     <section id="assoc" class="section-padding bg-light">
         <div class="container">
@@ -201,8 +161,80 @@
             </div>
         </div>
     </section>
+
+    <section id="formations" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Parcours Académique</h2>
+
+            <div class="grid-3">
+                <article class="school-card">
+                    <div class="school-img" style="background-image: url('polytechnique.jpeg');"></div>
+                    <div class="school-info">
+                        <h4>École Polytechnique de Montréal</h4>
+                        <span class="school-year">Août - Décembre 2026</span>
+                        <p><strong>Échange universitaire</strong></p>
+                        <p>Cybersécurité de l'IA : attaques adversariales (FGSM, PGD, C&W), empoisonnement de modèles ML, défenses. Applications sur infrastructures critiques.</p>
+                        <p style="margin-top: 10px;">Architecture bas-niveau : microprocesseurs, pipeline CPU, assembleur, systèmes embarqués.</p>
+                    </div>
+                </article>
+
+                <article class="school-card">
+                    <div class="school-img" style="background-image: url('imt.jpg');"></div>
+                    <div class="school-info">
+                        <h4>IMT Nord Europe (Mines de Douai)</h4>
+                        <span class="school-year">2024 - 2027 • GPA: 3,7/4</span>
+                        <p><strong>Diplôme d'ingénieur</strong></p>
+                        <p>Spécialisation <strong>Systèmes Intelligents, Sécurisés et Communicants</strong> : Architectures réseaux (4G/5G, IPv6), sécurisation (cybersécurité, ethical hacking, analyse de risque, RGPD).</p>
+                        <p style="margin-top: 10px;">Conception de solutions Cloud et Microservices. Data, Machine Learning et projets de recherche électronique embarqué.</p>
+                    </div>
+                </article>
+
+                <article class="school-card">
+                    <div class="school-img" style="background-image: url('massena.jpg');"></div>
+                    <div class="school-info">
+                        <h4>Lycée Masséna (Nice)</h4>
+                        <span class="school-year">2022 - 2024</span>
+                        <p><strong>CPGE Scientifique (PCSI/PC)</strong></p>
+                        <p>Classe préparatoire aux grandes écoles. Rigueur, organisation et capacité de travail intense.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="projets" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title">Projets GitHub</h2>
+            
+            <div class="grid-3">
+                <article class="school-card" style="padding: 2rem; align-items: center; text-align: center;">
+                    <i class="fas fa-bug icon-category" style="margin-bottom: 1rem;"></i>
+                    <div class="school-info" style="padding: 0;">
+                        <h4>CVE Tracker</h4>
+                        <p style="margin-top: 1rem;">Outil de veille en cybersécurité construit de zéro : NVD API, enrichissement par Mistral AI, notifications Telegram et automatisation via GitHub Actions.</p>
+                    </div>
+                </article>
+
+                <article class="school-card" style="padding: 2rem; align-items: center; text-align: center;">
+                    <i class="fas fa-futbol icon-category" style="margin-bottom: 1rem;"></i>
+                    <div class="school-info" style="padding: 0;">
+                        <h4>Prédiction de matchs</h4>
+                        <p style="margin-top: 1rem;">Simulation Monte-Carlo (20 000 itérations) couplée à un modèle XGBoost entraîné sur un dataset Kaggle, avec cache des probabilités calculées.</p>
+                    </div>
+                </article>
+
+                <article class="school-card" style="padding: 2rem; align-items: center; text-align: center;">
+                    <i class="fas fa-microchip icon-category" style="margin-bottom: 1rem;"></i>
+                    <div class="school-info" style="padding: 0;">
+                        <h4>NanoTracker</h4>
+                        <p style="margin-top: 1rem;">Bracelet connecté sur Arduino embarquant du TinyML (Edge Impulse) : comptage de pas par filtrage EMA et seuil dynamique.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
     
-    <section id="hobbies" class="section-padding bg-light">
+    <section id="hobbies" class="section-padding">
         <div class="container">
             <h2 class="section-title">Passions & Hobbies</h2>
             <div class="skills-grid">
@@ -217,7 +249,7 @@
                         <span><i class="fas fa-fist-raised"></i> Boxe</span>
                         <span><i class="fas fa-life-ring"></i> Sauvetage Sportif</span>
                     </div>
-                    </div>
+                </div>
 
                 <div class="skill-category">
                     <i class="fas fa-plane-departure icon-category"></i>
@@ -231,7 +263,7 @@
                         <span>Pologne</span>
                         <span>Espagne</span>
                     </div>
-                    </div>
+                </div>
 
                 <div class="skill-category">
                     <i class="fas fa-book-open icon-category"></i>
@@ -243,12 +275,12 @@
                         <span>Bénévolat</span>
                         <span>Associatif</span>
                     </div>
-                    </div>
+                </div>
             </div>
         </div>
     </section>
 
-    <section id="competences" class="section-padding">
+    <section id="competences" class="section-padding bg-light">
         <div class="container">
             <h2 class="section-title">Compétences Techniques</h2>
             
@@ -322,7 +354,7 @@
         </div>
     </section>
 
-    <section id="certifications" class="section-padding bg-light">
+    <section id="certifications" class="section-padding">
         <div class="container">
             <h2 class="section-title">Badges & Certifications</h2>
             
@@ -363,7 +395,7 @@
         </div>
     </section>
 
-    <section id="contact" class="section-padding contact-section">
+    <section id="contact" class="section-padding contact-section bg-light">
         <div class="container">
             <div class="contact-wrapper">
                 <div class="contact-info">
