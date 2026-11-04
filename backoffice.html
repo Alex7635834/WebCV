@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Connexion</title>
+  <meta name="theme-color" content="#f3f0e8">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23161512'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='28' fill='%23f3f0e8'%3EAR%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bo">
+  <!--
+    2/3
+    Ce formulaire est (volontairement) vulnérable.
+  -->
+  <main class="bo-card">
+    <h1>Connexion</h1>
+    <form class="bo-form" id="login" autocomplete="off">
+      <input type="text" name="u" placeholder="Identifiant" aria-label="Identifiant" spellcheck="false" autocapitalize="off">
+      <input type="password" name="p" placeholder="Mot de passe" aria-label="Mot de passe">
+      <button type="submit">Se connecter</button>
+    </form>
+    <div class="bo-result" id="result" aria-live="polite"></div>
+  </main>
+
+  <p class="bo-foot">Ceci est une page d'authentification fictive.</p>
+
+  <script src="ctf.js"></script>
+</body>
+</html>

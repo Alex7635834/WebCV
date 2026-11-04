@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /backoffice.html
+
+# Rien à voir ici… ou presque. 🚩
